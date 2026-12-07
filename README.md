@@ -107,7 +107,8 @@ I turn ambitious ideas into fast, reliable, and thoughtfully designed products. 
 <br />
 
 <img width="49%" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Animated view of most-used languages by commit" />
-<img width="49%" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="Animated GitHub statistics" />
+<p><strong>Synthetic demo — illustrative data only. The 337 stars shown are not the real GitHub total.</strong></p>
+<img width="49%" src="./assets/synthetic-demo-stats.svg" alt="Synthetic demo GitHub statistics card; illustrative total of 337 stars, not real data" />
 
 </div>
 
