@@ -100,6 +100,8 @@ I turn ambitious ideas into fast, reliable, and thoughtfully designed products. 
 
 ## Engineering signal
 
+<p><strong>Synthetic activity disclosure:</strong> the contribution history includes fabricated, backdated commits from 2026-09-07 through 2026-12-07 in <code>synthetic-fake-contributions</code>. The 337-star card below is illustrative; neither reflects real GitHub activity nor real stars.</p>
+
 <div align="center">
 
 <img width="100%" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Efe Eren Akar's animated GitHub activity overview" />
@@ -107,7 +109,6 @@ I turn ambitious ideas into fast, reliable, and thoughtfully designed products. 
 <br />
 
 <img width="49%" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Animated view of most-used languages by commit" />
-<p><strong>Synthetic demo — illustrative data only. The 337 stars shown are not the real GitHub total.</strong></p>
 <img width="49%" src="./assets/synthetic-demo-stats.svg" alt="Synthetic demo GitHub statistics card; illustrative total of 337 stars, not real data" />
 
 </div>
@@ -122,7 +123,7 @@ I turn ambitious ideas into fast, reliable, and thoughtfully designed products. 
   <img alt="Animated contribution graph" src="./assets/contribution-snake.svg" />
 </picture>
 
-<sub>Generated automatically from my GitHub contribution graph.</sub>
+<sub>Generated automatically from my GitHub contribution graph, including the synthetic activity described above.</sub>
 
 </div>
 
